@@ -2,7 +2,7 @@
 
 Compara a cada intervalo de 30 min o **previsto × realizado** de uma operação real (call center bancário, 1999). Recalcula com Erlang C quantos agentes o volume real exigia, confronta com os agentes que estavam operando e **alerta no Slack** os piores intervalos, junto com o impacto do dia em horas-agente.
 
-Os dados vêm do [wfm-databricks-pipeline](../wfm-databricks-pipeline), em `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
+Os dados vêm do [wfm-databricks-pipeline](https://github.com/Matheus0ecko/wfm-databricks-pipeline), em `data/demanda_intervalo.csv`. A fonte é o Technion SEE Lab, *Anonymous Bank*.
 
 ## Replay: domingo, 12/12/1999
 
@@ -44,4 +44,4 @@ O envio usa um [Incoming Webhook](https://api.slack.com/messaging/webhooks) do S
 ## Próximos passos
 
 - Agendar a cada 30 min como task do job no Databricks, lendo a tabela gold.
-- Usar o fator de disponibilidade calibrado no [wfm-simulacao-filas](../wfm-simulacao-filas), para que "faltam N agentes" reflita os agentes efetivos.
+- Usar o fator de disponibilidade calibrado no [wfm-simulacao-filas](https://github.com/Matheus0ecko/wfm-simulacao-filas), para que "faltam N agentes" reflita os agentes efetivos.
